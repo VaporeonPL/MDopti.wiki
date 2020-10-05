@@ -1,1 +1,1 @@
-Welcome to the MDopti wiki!
+Na tej stronie nic nie ma.
